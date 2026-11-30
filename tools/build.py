@@ -8,15 +8,15 @@ UPDATED = '2026-11-02'
 # Google Search Console : coller ici le « content » de la balise HTML de vérification (méthode « Balise HTML »).
 GSC_VERIFY = ''
 # Google Analytics 4 : coller ici l'ID de mesure du flux Web (G-XXXXXXXXXX).
-GA_ID = ''
+GA_ID = 'G-5P7C3H0959'
 # Google Tag Manager : ID du conteneur (GTM-XXXXXXX). Le GA4 se configure dans GTM (balise Google + ID G-…).
-GTM_ID = 'GTM-P3DR6CJX'
+GTM_ID = ''
 # Pinterest : contenu de la balise <meta name="p:domain_verify"> (Revendiquer le site web).
 PIN_VERIFY = 'ac6b99e3c4b6fd89334980767a1009cc'
 # GA4 + événement « affiliate_click » à chaque clic vers Amazon (nom du produit, page).
 GA_SNIPPET = ('<script async src="https://www.googletagmanager.com/gtag/js?id=__GA__"></script><script>window.dataLayer=window.dataLayer||[];'
               'function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","__GA__");'
-              'document.addEventListener("click",e=>{const a=e.target.closest(\'a[href*="amazon."]\');if(!a)return;const c=a.closest(".pick");'
+              'document.addEventListener("click",e=>{const a=e.target.closest(\'a[href*="amazon"]\');if(!a)return;const c=a.closest(".pick");'
               'gtag("event","affiliate_click",{item_name:c?c.querySelector("h3").textContent:a.textContent.trim().slice(0,80),page_path:location.pathname,link_url:a.href,transport_type:"beacon"})})</script>')
 
 # GTM + événement dataLayer « affiliate_click » à chaque clic vers Amazon (déclencheur « Événement personnalisé » dans GTM).
