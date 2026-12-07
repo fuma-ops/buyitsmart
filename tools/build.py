@@ -261,8 +261,10 @@ write('404.html', page('Page not found – Buy It Smart', 'This page does not ex
 
 exec(open('tools/usecases.py').read())
 exec(open('tools/products.py').read())
+exec(open('tools/pins.py').read())
 
 pages = [('/', '1.0'), ('/guides/', '0.6'), ('/guides/black-friday-kitchen-home-deals/', '0.9'), ('/guides/robot-vacuum/', '0.9'), ('/guides/air-fryer/', '0.9'), ('/guides/coffee-maker/', '0.9'), ('/guides/bed-sheets/', '0.9'), ('/about/', '0.3'), ('/privacy/', '0.1')]
+pages += [(u, '0.7') for u in PIN_PAGES]
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'
       + ''.join(f'<url><loc>{SITE}{p}</loc><lastmod>{UPDATED}</lastmod><priority>{pr}</priority>' + (f'<image:image><image:loc>{SITE}/assets/img/robot-vacuum.jpg</image:loc></image:image>' if 'robot' in p else f'<image:image><image:loc>{SITE}/assets/img/cf-breakfast-coffee.jpg</image:loc></image:image>' if 'coffee' in p else f'<image:image><image:loc>{SITE}/assets/img/bd-white-cotton-sheets.jpg</image:loc></image:image>' if 'bed-sheets' in p else f'<image:image><image:loc>{SITE}/assets/img/air-fryer.jpg</image:loc></image:image>' if ('air-fryer' in p or 'black-friday' in p) else '') + '</url>' for p, pr in pages + EXTRA_PAGES) + '</urlset>\n')
 print('ok')
