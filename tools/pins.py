@@ -13,6 +13,7 @@ from urllib.parse import urlencode as _ue
 PINS = json.load(open('tools/pins.json'))
 AFF = 'Affiliate link: I may earn a commission at no extra cost to you. #affiliate'
 TAGS = [  # (motif dans le chemin, hashtags)
+    ('christmas', ['#christmasgifts', '#giftideas', '#kitchengifts', '#giftsforcooks', '#coffeegifts']),
     ('coffee', ['#coffeemaker', '#espressomachine', '#coffeelovers', '#coffeebar', '#kitchenappliances']),
     ('air-fryer', ['#airfryer', '#airfryerrecipes', '#healthycooking', '#kitchengadgets', '#kitchenappliances']),
     ('robot', ['#robotvacuum', '#cleaningtips', '#cleaninghacks', '#smarthome', '#homecleaning']),

@@ -246,7 +246,8 @@ write('oauth/callback/index.html', page('Authorization – Buy It Smart', 'Autho
 exec(open('tools/categories.py').read())
 
 # ---------- Tous les guides + 404 ----------
-GUIDES = [('/guides/black-friday-kitchen-home-deals/', '/assets/img/air-fryer.jpg', 'Black Friday 2026', 'Black Friday 2026: how to spot a real kitchen &amp; home deal', '6 checks before you buy on sale + our shortlist of 6 smart gifts.', '5 min read'),
+GUIDES = [('/guides/christmas-kitchen-gifts/', '/assets/img/coffee.jpg', 'Christmas 2026', 'Christmas kitchen gift guide 2026: gifts they’ll actually use', '6 picks from our guides, 8 gift ideas and stocking stuffers for cooks and coffee lovers.', '6 min read'),
+          ('/guides/black-friday-kitchen-home-deals/', '/assets/img/air-fryer.jpg', 'Black Friday 2026', 'Black Friday 2026: how to spot a real kitchen &amp; home deal', '6 checks before you buy on sale + our shortlist of 6 smart gifts.', '5 min read'),
           ('/guides/air-fryer/', '/assets/img/air-fryer.jpg', 'Kitchen', 'Best healthy air fryer 2026: size, coating, cleaning', 'Glass, ceramic or nonstick, basket or oven… and 3 picks for every budget.', '6 min read'),
           ('/guides/coffee-maker/', '/assets/img/cf-breakfast-coffee.jpg', 'Coffee', 'Best coffee maker 2026: drip, pod or espresso?', 'Brew style, grinder, cost per cup… and 3 picks for every budget.', '6 min read'),
           ('/guides/bed-sheets/', '/assets/img/bd-white-cotton-sheets.jpg', 'Bedroom', 'Best bed sheets 2026: percale, sateen or linen?', 'Weave, fiber, thread count, deep pockets… and 3 picks for every budget.', '6 min read'),
@@ -261,6 +262,7 @@ write('404.html', page('Page not found – Buy It Smart', 'This page does not ex
 
 exec(open('tools/usecases.py').read())
 exec(open('tools/products.py').read())
+exec(open('tools/gifts.py').read())
 exec(open('tools/pins.py').read())
 
 pages = [('/', '1.0'), ('/guides/', '0.6'), ('/guides/black-friday-kitchen-home-deals/', '0.9'), ('/guides/robot-vacuum/', '0.9'), ('/guides/air-fryer/', '0.9'), ('/guides/coffee-maker/', '0.9'), ('/guides/bed-sheets/', '0.9'), ('/about/', '0.3'), ('/privacy/', '0.1')]

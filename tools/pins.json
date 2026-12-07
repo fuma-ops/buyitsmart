@@ -10,7 +10,44 @@
     "guide": "/guides/coffee-maker/",
     "guide_name": "coffee maker buying guide",
     "category": "Coffee",
-    "keywords": ["coffee maker", "espresso machine", "kitchen appliances", "coffee lovers"],
+    "keywords": [
+      "coffee maker",
+      "espresso machine",
+      "kitchen appliances",
+      "coffee lovers"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "slug": "best-air-fryers-2026",
+    "title": "Best Air Fryers 2026: Smart Picks for Every Budget",
+    "pin_title": "Best Air Fryers 2026",
+    "desc": "Basket, glass or oven-style? Our 3 smart air fryer picks for 2026 (budget, healthy glass, premium oven) and what to check before you buy: size, coating, cleaning.",
+    "image": "/assets/img/pins/best-air-fryers-2026.jpg",
+    "alt": "Best air fryers 2026: a glass air fryer with chicken wings, a black basket air fryer with fries and an air fryer toaster oven on a teal background",
+    "guide": "/guides/air-fryer/",
+    "guide_name": "air fryer buying guide",
+    "category": "Kitchen",
+    "keywords": [
+      "air fryer",
+      "kitchen gadgets"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "slug": "christmas-kitchen-gifts-2026",
+    "title": "Christmas Kitchen Gifts 2026: Gifts They'll Actually Use",
+    "pin_title": "Christmas Kitchen Gifts 2026",
+    "desc": "The best Christmas kitchen gifts for coffee lovers, home cooks and busy parents: espresso machines, air fryers, Dutch ovens and stocking stuffers, plus 5 checks so your gift gets used.",
+    "image": "/assets/img/pins/christmas-kitchen-gifts-2026.jpg",
+    "alt": "Christmas kitchen gifts 2026: espresso machine, air fryer, red Dutch oven, coffee grinder, tumbler and kitchen scale with red ribbons",
+    "guide": "/guides/christmas-kitchen-gifts/",
+    "guide_name": "Christmas kitchen gift guide",
+    "category": "Christmas gifts",
+    "keywords": [
+      "christmas gifts",
+      "kitchen gifts"
+    ],
     "date": "2026-12-07"
   }
 ]
